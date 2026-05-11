@@ -10,7 +10,7 @@ colors = ["LightSteelBlue", "CornflowerBlue", "Thistle", "MediumPurple", "Medium
 tim.speed('fastest')
 
 def draw_spirograph(size_of_gap):
-    for _ in range(360 // size_of_gap):
+    for _ in range(int(360 / size_of_gap)):
         tim.color(random.choice(colors))
         tim.circle(100)
         tim.setheading(tim.heading() + size_of_gap)
