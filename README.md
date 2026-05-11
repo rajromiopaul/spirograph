@@ -14,7 +14,7 @@ The script draws overlapping circles rotated at a fixed angle to each other, cre
 ## How to Run
 
 ```bash
-python spirograph.py
+python main.py
 ```
 
 A window will open and the turtle will begin drawing the spirograph immediately.
@@ -49,5 +49,4 @@ Each circle is drawn in a randomly chosen color from the palette, and the turtle
 
 - **Change the gap size:** Pass a different value to `draw_spirograph()`. Try `10` for a sparse pattern or `2` for a very dense one.
 - **Change the circle size:** Modify the `tim.circle(100)` radius value.
-- **Change colors:** Edit the `colors` list with any valid [turtle color names](https://cs111.wellesley.edu/labs/lab01/colors) or RGB tuples (since `colormode(255)` is enabled).
 - **Change speed:** Adjust `tim.speed()` — valid values are `'slowest'`, `'slow'`, `'normal'`, `'fast'`, `'fastest'`.
